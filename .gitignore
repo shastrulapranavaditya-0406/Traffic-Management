@@ -1,0 +1,22 @@
+cd "C:\Users\User\Desktop\AI-Based-Predictive-Traffic-Management-FIXED"
+gh repo create AI-Based-Predictive-Traffic-Management-FIXED --public --source=. --remote=origin --push# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.env.*
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# Editor
+.vscode/
+.DS_Store
+
+# OS
+Thumbs.db

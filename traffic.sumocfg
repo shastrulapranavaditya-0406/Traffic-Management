@@ -1,0 +1,1 @@
+<configuration><input><net-file value="traffic.net.xml"/></input><time><begin value="0"/></time><end value="3600"/></time></configuration>
